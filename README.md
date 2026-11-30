@@ -1,7 +1,7 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
 ## DATE: 3/11/26
 ## NAME : SHANMUGAPRIYA R P
-## REFERANCE NO: 26009333
+## REFERENCE NO: 26009333
 
 ## AIM:
 To create a 3D model from given orthographic projection.
