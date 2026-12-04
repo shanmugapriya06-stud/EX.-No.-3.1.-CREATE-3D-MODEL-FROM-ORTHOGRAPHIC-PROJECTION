@@ -105,8 +105,8 @@ STEP 13: After completing the 3D model, switch to the Drawing workspace and crea
 
 
 ## INPUT:
+<img width="992" height="690" alt="image" src="https://github.com/user-attachments/assets/72ad5abb-9dc3-4e49-bc6a-cd490fe54f81" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
 
